@@ -78,6 +78,47 @@ I help teams understand not just **what happened, but why it happened and what t
 
 I'm building a portfolio focused on practical business problems, data-driven insights, and decision support.
 
+
+### 📊 Contact Centre Interval Performance & Workforce Reporting | Multi-Language Excel Dashboard
+
+**Tools:** Microsoft Excel · Operations Analytics · Workforce Management
+
+Built an operational reporting solution inspired by my hands-on experience in Real-Time Workforce Management, where accurate, timely reporting is essential for understanding contact centre performance and making informed staffing decisions.
+
+The solution brings together call-level data, forecasts, and workforce information into a consolidated reporting view across three language operations: Philippines (PH), Malaysia (MY), and Singapore (SG).
+
+Rather than looking at performance metrics in isolation, the report connects customer demand, service delivery, and workforce coverage in one place. It allows operations teams to monitor hourly performance, identify potential gaps, and understand how staffing aligns with incoming demand.
+
+**Key capabilities:**
+- Consolidates multiple operational data sources into a structured reporting solution.
+- Provides separate, consistent dashboards for PH, MY, and SG operations.
+- Uses dynamic date selection to retrieve and display hourly performance.
+- Aggregates 30-minute source data into hourly reporting intervals.
+- Tracks forecast vs. offered contacts, AHT, AHT ratio, answered percentage, and service level.
+- Compares required, scheduled, and present headcount to support workforce coverage monitoring.
+
+**Questions the report helps answer:**
+- How does actual contact demand compare with forecasted volumes?
+- How are key performance indicators changing throughout the day?
+- Are staffing levels aligned with operational requirements?
+- Where might gaps between required, scheduled, and present headcount affect service delivery?
+- How can managers access a clearer, consolidated view of hourly operations?
+
+**Why this project matters:**
+
+My experience in real-time operations showed me that reporting is not simply about presenting numbers. It is about bringing information together, making performance easier to interpret, and giving decision-makers the visibility they need to respond to operational challenges.
+
+This project demonstrates how Excel can be used to build a structured, multi-source reporting solution that supports that process.
+
+**Data note:** All data used in this portfolio version is synthetic and does not contain real customer or employee information.
+
+**Project status:** Completed
+
+[View Project](https://github.com/bridgetgachiri/Contact-Centre-Interval-Performance-Dashboard-Report)
+
+---
+
+
 ### 🛍️ Supply Chain Analytics | Supplier Selection, Scenario Planning & Make vs. Buy
 
 **Tools:** Power BI · Business Analysis
